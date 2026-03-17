@@ -1,0 +1,33 @@
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    background-color: aliceblue;
+    padding: 10px 40px;
+}
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(153, 61, 234);
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap:25px;
+}
+.nav-links  a{
+    text-decoration: none;
+    font-size: 16px;
+    color: black;
+}
+.nav-links a:hover{
+    color: aqua;
+}
+.menu-icon{
+    display: none;
+}
+#menu-toggle{
+    display:none;
+}
+.menu-icon{
+    font-size: large;
+}
